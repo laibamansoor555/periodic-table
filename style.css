@@ -1,0 +1,153 @@
+.periodic-table {
+    display: grid;
+    grid-template-columns: repeat(18, minmax(40px, 1fr));
+    gap: 5px;
+    padding: 10px;
+}
+
+.element {
+    background: #fff;
+    border: 1px solid #ccc;
+    text-align: center;
+    padding: 6px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+     background-color: rgba(255, 255, 255, 0.85);
+}
+
+.number {
+    font-size: 12px;
+    color: gray;
+}
+
+.symbol {
+    font-size: 18px;
+    font-weight: bold;
+}
+.element:hover {
+  transform: scale(1.4);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+.alkali {
+    background-color: #f94144;
+}
+
+.alkaline {
+    background-color: #f3722c;
+}
+
+.transition {
+    background-color: #f9c74f;
+    color: #000;
+}
+
+.lant {
+    background-color: #90be6d;
+    color: #000;
+}
+
+.acti {
+    background-color: #43aa8b;
+    color: #000;
+}
+
+.basic-metal {
+    background-color: #577590;
+}
+
+.metalloid {
+    background-color: #f8961e;
+    color: #000;
+}
+
+.nonmetal {
+    background-color: #277da1;
+}
+
+.halogen {
+    background-color: #9b5de5;
+}
+
+.noble-gas {
+    background-color: #4cc9f0;
+    color: #000;
+}
+h1 {
+    margin: 20px auto;
+    font-size: 2.5em;
+    color: black;
+    text-align: center;
+}
+body {
+    background-image:url(assets/down.webp);
+    background-size: cover; 
+    background-repeat: no-repeat; 
+    background-position: center; 
+    margin: 0;
+    padding: 0;}
+
+   @media screen and (max-width: 1024px) {
+    .periodic-table {
+        grid-template-columns: repeat(12, minmax(30px, 1fr));
+        gap: 4px;
+    }
+
+    .element {
+        padding: 5px;
+    }
+
+    .symbol {
+        font-size: 16px;
+    }
+
+    .number {
+        font-size: 11px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .periodic-table {
+        grid-template-columns: repeat(6, minmax(40px, 1fr));
+        gap: 3px;
+    }
+
+    .element {
+        padding: 4px;
+    }
+
+    .symbol {
+        font-size: 14px;
+    }
+
+    .number {
+        font-size: 10px;
+    }
+
+    h1 {
+        font-size: 1.6em;
+    }
+}
+.legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin: 20px auto;
+    max-width: 1000px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 8px;
+    font-size: 13px;
+    border-radius: 4px;
+    flex: 1 1 100px; 
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+    color: white;
+    max-width: 150px;
+}
+
